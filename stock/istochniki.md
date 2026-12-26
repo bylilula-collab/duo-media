@@ -7,3 +7,4 @@ samet_nangshe.jpg | рассвет, смотровая Самет Нангше, 
 slon_v_more.jpg | слон в море (не с экскурсии Duo, не подавать как свою) | см. katalog.txt в «Библиотека перебивок» | см. katalog.txt, проверить перед использованием | номер 2135307
 samet_nangshe_utro.jpg | утро, смотровая Самет Нангше, залив Пханг Нга, скалы и мангры | Kamol2523 | CC BY-SA 4.0, автора указывать в подписи | https://commons.wikimedia.org/wiki/File:Samet_Nangshe.jpg
 mai_khao.jpg | пляж Май Кхао у забора аэропорта Пхукета (самолёта в кадре нет) | Xatab86 | CC BY-SA 4.0, автора указывать в подписи | https://commons.wikimedia.org/wiki/File:Mai_Khao.jpg
+tuktuk_patong.jpg | жёлтый тук-тук, Патонг, Пхукет (Thawiwong Road) | Martybugs (Martin Pot) | CC BY-SA 3.0, автора указывать в подписи | https://commons.wikimedia.org/wiki/File:PhuketTukTuk.jpg
